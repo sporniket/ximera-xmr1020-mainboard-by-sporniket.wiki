@@ -4,12 +4,14 @@ Welcome to the ximera-xmr1020-mainboard-by-sporniket wiki!
 
 **TOC**
 
+```
 1. General service manual
 1.1. Introduction
 1.2. Theroy of operation
 1.2.1 Main system
 1.2.2 The "Media" subsystem
 1.2.3 Orchestration
+```
 
 # General service manual
 
