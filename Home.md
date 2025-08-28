@@ -61,9 +61,20 @@ The _Media_ unit manage a handful of peripherals. It is enabled by the _Director
 
 > The capabilities to generate HDMI/DVI frames
 
+The Video processor store the actual video frame in the ST-RAM, in a format depending on the video mode.
+
+All the video modes of the STe are availables, (WISH) and some other mode with more capabilities (definitions, color representation and constraints).
+
+The video signal is output through the HDMI looking port.
+
 #### The Audio subsystem
 
 > The PSG and DMA sound
+
+There are 2 audio processors : 
+
+* (WISH) A Programmable Sound Generator (PSG) compatible with the Yamaha YM-2149, and with activable added capabilities.
+* (WISH) A Direct Memory Access digital sound rendering at 50/25/12.5/6.25 kHz, mono and stereo
 
 #### The HID subsystem
 
