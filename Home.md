@@ -83,7 +83,9 @@ The _Media_ unit manage a handful of peripherals. It is enabled by the _Director
 
 #### Interrupt priorities
 
-The Interrupt signal bus (`/IPL[0..2]`) of the _MicroProcessing Unit_ is driven by the _Director_. The actual interrupts that it will recieve are the following, in priority order (the actual priority value will be the bitwise inverted value because the bus is active low, e.g. priority level 7 will be send as NOT(7) = 0)
+##### Microprocessor interrupts
+
+The Interrupt signal bus (`/IPL[0..2]`) of the _MicroProcessing Unit_ is driven by the _Director_. The actual interrupts that it will recieve are the following, in decreasing priority order (on a logic analyzer, the actual priority value will be the bitwise inverted value because the bus is active low, e.g. priority level 7 will be send as NOT(7) = 0)
 
 * 7 : Interrupt level 7 from the Mega Bus extension
 * 6 : MFP interrupts
@@ -93,3 +95,17 @@ The Interrupt signal bus (`/IPL[0..2]`) of the _MicroProcessing Unit_ is driven 
 * 2 : HSYNC interrupts
 * 1 : N/A - RESERVED
 * 0 : N/A - RESERVED
+
+##### MFP interrupts
+
+When the MFP emit an interrupt, it is further interpreted between 16 auto-vectored interrupts, and others (non auto-vectored) interrupts.
+
+> explain the process, see profibuch, mfp and mcu datasheets.
+
+###### Auto-vectored interrupts
+
+> todo...
+
+###### Other interrupts
+
+> todo...
