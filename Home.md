@@ -102,6 +102,8 @@ When the MFP emit an interrupt, it is further interpreted between 16 auto-vector
 
 > explain the process, see profibuch, mfp and mcu datasheets.
 
+> especially, explain the source of a particular interrupt (e.g. how HID and MIDI IRQs from the _Media_ unit are converted into ACIA IRQs sent to the MFP)
+
 ###### Auto-vectored interrupts
 
 > todo...
